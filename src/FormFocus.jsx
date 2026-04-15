@@ -9,7 +9,8 @@ function FormFocus() {
 
   return (
     <div>
-      <input ref={inputRef} />
+      <input ref={inputRef} placeholder="First Name"/>
+      <input placeholder="Last Name"/>
     </div>
   );
 }
